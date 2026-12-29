@@ -1,0 +1,22 @@
+{
+  "name": "batch-gfx-engine",
+  "version": "1.0.0",
+  "description": "Lightweight Remotion project for bulk 2D PNG thumbnails and banners.",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio",
+    "render:thumb": "remotion still src/index.ts ThumbnailCard",
+    "render:banner": "remotion still src/index.ts BannerCard"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.0",
+    "@remotion/cli": "^4.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0"
+  }
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "thumb_01",
+    "type": "thumbnail",
+    "props": {
+      "title": "Epic Roblox Win",
+      "badge": "NEW",
+      "accentColor": "#ff3b3b",
+      "bgColor": "#0b0f1a"
+    }
+  },
+  {
+    "id": "thumb_02",
+    "type": "thumbnail",
+    "props": {
+      "title": "Insane Obby Record",
+      "badge": "HOT",
+      "accentColor": "#f59e0b",
+      "bgColor": "#111827",
+      "bgImageUrl": ""
+    }
+  },
+  {
+    "id": "banner_01",
+    "type": "banner",
+    "props": {
+      "name": "GameHub Server",
+      "tagline": "Play. Create. Connect.",
+      "cta": "Join Now",
+      "accentColor": "#3b82f6",
+      "bgColor": "#0a0a0f",
+      "features": ["24/7 Uptime", "Custom Bots", "Active Community"]
+    }
+  }
+]
